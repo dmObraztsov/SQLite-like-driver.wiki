@@ -78,9 +78,6 @@ Trigger: Invalid query entered.
 1. The parser detects an error and displays it.
 2. The system continues normal operation.
 
-![modiifyingDBdata](https://github.com/user-attachments/assets/e431b851-953f-49d0-a784-45068cf7213f)
-
-
 Alternative scenario B — File system error:
 
 Trigger: File system operation fails.
@@ -89,6 +86,7 @@ Trigger: File system operation fails.
 2. The error message is shown.
 3. The system continues normal operation.
 
+![modiifyingDBdata](https://github.com/user-attachments/assets/e431b851-953f-49d0-a784-45068cf7213f)
 
 #### Use-Case 5.1.3: Transaction control.
 
