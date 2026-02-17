@@ -1,3 +1,5 @@
+
+![changingDBstructure](https://github.com/user-attachments/assets/bf9cfddc-4d4b-4d3e-a5a2-3c44a057a82b)
 # Software architecture document for project <SQL-Lite like DB>
 
 ## Authors 
