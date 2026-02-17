@@ -156,7 +156,7 @@ except SELECTs.
 * There must be JDBC support for using our system in Java programs
 * Our system must successfully work with large size of database
 
-#### 1.4. Additional goals, restrictions and preferences
+### 1.4. Additional goals, restrictions and preferences
 
 * Potential expansion to network mode.
 * Optimized data storage in columns.
