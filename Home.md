@@ -1,5 +1,4 @@
 
-![changingDBstructure](https://github.com/user-attachments/assets/bf9cfddc-4d4b-4d3e-a5a2-3c44a057a82b)
 # Software architecture document for project <SQL-Lite like DB>
 
 ## Authors 
@@ -48,6 +47,8 @@ Trigger: A failure occurs during file system operations.
 1. The error is displayed.
 2. The system continues working normally.
 
+![changingDBstructure](https://github.com/user-attachments/assets/bf9cfddc-4d4b-4d3e-a5a2-3c44a057a82b)
+
 
 #### Use-Case 5.1.2: Modifying the DB data
 
@@ -76,6 +77,9 @@ Trigger: Invalid query entered.
 
 1. The parser detects an error and displays it.
 2. The system continues normal operation.
+
+![modiifyingDBdata](https://github.com/user-attachments/assets/e431b851-953f-49d0-a784-45068cf7213f)
+
 
 Alternative scenario B — File system error:
 
@@ -129,6 +133,9 @@ Trigger: External interruption
 occurs.
 
 1. The system terminates critically.
+
+![transactionControl](https://github.com/user-attachments/assets/6fbec709-27f8-4717-8ae7-d05dd8ab308c)
+
 
 
 ### 1.2 Non-functional requirements
