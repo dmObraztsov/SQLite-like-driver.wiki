@@ -1,3 +1,3 @@
-#Software architecture document for project <SQL-Lite like DB>
+# Software architecture document for project <SQL-Lite like DB>
 
 
