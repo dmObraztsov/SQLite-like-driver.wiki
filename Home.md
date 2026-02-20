@@ -5,7 +5,7 @@
 * Sidorenko Sofia, 24215
 * Munkuev Vladislav, 24215
 * Obraztsov Dmitry, 24214
-* Romanenko Nikita, 24214
+* Romanenko Nikita, 24214 Main architecture and code
 
 ## 1. Goals and limitations
 
