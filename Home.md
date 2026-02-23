@@ -4,7 +4,7 @@
 ## Authors 
 * Sidorenko Sofia, 24215: Technical documentation, exception classes, code
 * Munkuev Vladislav, 24215
-* Obraztsov Dmitry, 24214
+* Obraztsov Dmitry, 24214: Tests, grammar, code
 * Romanenko Nikita, 24214: Main architecture and code
 
 ## 1. Goals and limitations
